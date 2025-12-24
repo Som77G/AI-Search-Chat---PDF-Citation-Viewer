@@ -84,7 +84,7 @@ export default function ChatInput() {
   return (
     <div className="mt-4 flex gap-2">
       <input
-        className="flex-1 border rounded px-3 py-2"
+        className="flex-1 rounded px-3 py-2 border"
         value={input}
         onChange={(e) => setInput(e.target.value)}
         placeholder="Ask a question..."

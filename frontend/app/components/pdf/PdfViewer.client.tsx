@@ -19,7 +19,7 @@ export default function PdfViewer() {
           animate={{ x: 0, opacity: 1 }}
           exit={{ x: "100%", opacity: 0 }}
           transition={{ duration: 0.35 }}
-          className="fixed right-0 top-0 h-full w-full md:w-[40%] bg-white shadow-lg z-50"
+          className="fixed right-0 top-0 h-full w-full md:w-[40%] bg-[var(--background)] shadow-lg z-50"
         >
           <div className="flex items-center justify-between p-3 border-b">
             <span className="font-medium">Source Document</span>

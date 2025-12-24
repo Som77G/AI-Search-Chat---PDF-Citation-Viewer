@@ -12,10 +12,13 @@ export default function ChatMessage({ message }: { message: ChatMessageType }) {
 
   return (
     <div
+      className={`flex w-full ${message.role === "user" ? "justify-end" : "justify-start"}`}
+    >
+    <div
       className={`p-3 rounded ${
         message.role === "user"
-          ? "bg-blue-100 self-end"
-          : "bg-white border"
+          ? "bg-[var(--message-bg)] text-[var(--foreground)] self-end"
+          : "text-[var(--foreground)]"
       }`}
     >
       <p className="whitespace-pre-wrap">
@@ -55,6 +58,7 @@ export default function ChatMessage({ message }: { message: ChatMessageType }) {
         message.citations.length > 0 && (
             <SourceCards citations={message.citations} />
       )}
+    </div>
     </div>
   )
 }
